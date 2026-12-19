@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class sysnta{
+public class syntax{
     public static void main(String[] args) {
         // array declaration 
         // int [] arr;
